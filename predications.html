@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prédications & enseignements | MERR</title><link rel="stylesheet" href="style.css"></head><body><div class="topbar"><div class="container"><span><strong>MERR</strong> — Mission Évangélique Race Royale</span><span>Grandir dans la Parole</span></div></div><header><nav class="container navbar"><a class="brand" href="index.html"><span class="brand-mark">MERR</span><span><b>MERR</b><small>MISSION ÉVANGÉLIQUE RACE ROYALE</small></span></a><button class="menu-toggle">☰</button><ul class="nav-links"><li><a href="index.html">Accueil</a></li><li><a href="berger.html">Notre berger</a></li><li><a class="active" href="predications.html">Prédications</a></li><li><a href="bible.html">Bible en ligne</a></li><li><a class="nav-cta" href="index.html#contact">Contact</a></li></ul></nav></header><section class="page-hero"><div class="container"><div class="eyebrow">Ressources spirituelles</div><h1>Prédications & enseignements</h1><p>Un espace pour retrouver les messages, méditations et enseignements bibliques de la Mission Évangélique Race Royale.</p></div></section><main class="section"><div class="container"><div class="section-heading"><div class="kicker">Écouter, regarder, apprendre</div><h2>La Parole pour édifier votre foi</h2><p>Les nouveaux enseignements de l’église seront publiés ici sous forme de vidéos, d’enregistrements audio ou de notes de prédication.</p></div><div class="tools"><input id="searchSermons" class="field" type="search" placeholder="Rechercher un enseignement…" aria-label="Rechercher un enseignement"><select id="category" class="field"><option value="all">Toutes les catégories</option><option>Prédication</option><option>Enseignement biblique</option><option>Méditation</option><option>Évangélisation</option></select></div><div id="sermonGrid" class="sermon-grid"><div class="empty" style="grid-column:1/-1"><h3>Aucun enseignement publié pour le moment</h3><p>Les prédications officielles de MERR apparaîtront ici dès que les liens vidéo, audio ou les documents auront été fournis par l’église.</p></div></div><p class="notice">Pour publier un message, ajoutez ses informations et son lien vidéo/audio dans le fichier <b>enseignements.json</b> du dossier du site. Un modèle est fourni dans le projet.</p></div></main><footer class="footer"><div class="container"><div class="footer-main"><strong>Mission Évangélique Race Royale</strong><div class="footer-links"><a href="index.html">Accueil</a><a href="berger.html">Berger</a><a href="bible.html">Bible</a></div></div><div class="copyright">© <span data-year></span> MERR — Tous droits réservés.</div></div></footer><script src="app.js"></script><script>
+const list=document.getElementById('sermonGrid');let sermons=[];fetch('enseignements.json').then(r=>r.json()).then(d=>{sermons=d;render()}).catch(()=>{});function render(){const q=document.getElementById('searchSermons').value.toLowerCase(),cat=document.getElementById('category').value;const found=sermons.filter(s=>(cat==='all'||s.category===cat)&&[s.title,s.description,s.preacher,s.category].join(' ').toLowerCase().includes(q));if(!found.length){list.innerHTML='<div class="empty" style="grid-column:1/-1"><h3>Aucun enseignement à afficher</h3><p>Les nouveaux messages seront ajoutés ici par l’équipe MERR.</p></div>';return}list.innerHTML=found.map(s=>`<article class="sermon-card"><div class="tag">${s.category||'ENSEIGNEMENT'}</div><h3>${s.title}</h3><p class="muted">${s.preacher||'MERR'} ${s.date?' • '+s.date:''}</p><p>${s.description||''}</p>${s.url?`<p style="margin-top:15px"><a class="btn btn-gold" href="${s.url}" target="_blank" rel="noopener">Voir / écouter</a></p>`:''}</article>`).join('')}document.getElementById('searchSermons').addEventListener('input',render);document.getElementById('category').addEventListener('change',render);
+</script></body></html>
+<video controls preload="data" width="80%">
+   <source src="videos/predication 001.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 002.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 003.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 004.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 005.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 006.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 007.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video><video controls preload="data" width="80%">
+   <source src="videos/Predication 008.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
+<video controls preload="data" width="80%">
+   <source src="videos/Predication 009.mp4" type="video/mp4">
+votre navigateur ne prend pas en chargecette video.
+</video>
