@@ -9,5 +9,12 @@
   "orientation": "portrait",
   "background_color": "#fffaf1",
   "theme_color": "#111827",
-  "lang": "fr"
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./images/logo%20MERR.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
