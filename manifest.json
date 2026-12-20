@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "MERR - Mission Évangélique Race Royale",
+  "short_name": "MERR",
+  "description": "Bienvenue à la Mission Évangélique Race Royale.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf1",
+  "theme_color": "#111827",
+  "lang": "fr"
+}
