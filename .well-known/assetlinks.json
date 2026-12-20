@@ -1,1 +1,3 @@
+[ { "relation": [ "delegate_permission/common.handle_all_urls" ], "target": { "namespace": "android_app", "package_name": "Com.INKZserv.merr", "sha256_cert_fingerprints": [ "CA:D0:DF:B4:16:EB:E6:33:8B:EE:6D:8D:6D:C6:09:EC:7A:8C:F9:D1:60:77:AA:1B:F6:32:1E:C5:EE:33:B0:32" ] } } ]
+
 
